@@ -4,3 +4,4 @@ node_modules/
 .env
 .env.*
 링크인바이오-문구.md
+.claude/
