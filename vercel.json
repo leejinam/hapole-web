@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/i",
+      "destination": "/?utm_source=instagram&utm_medium=bio",
+      "statusCode": 302
+    },
+    {
+      "source": "/t",
+      "destination": "/?utm_source=threads&utm_medium=bio",
+      "statusCode": 302
+    }
+  ]
+}
